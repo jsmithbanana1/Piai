@@ -1,0 +1,22 @@
+[Unit]
+Description=Pi-AI lightweight local web interface
+After=pi-ai-llama.service
+Requires=pi-ai-llama.service
+
+[Service]
+Type=simple
+User=piaiserver
+Group=piaiserver
+Environment=PI_AI_WEB_HOST=0.0.0.0
+Environment=PI_AI_WEB_PORT=3000
+ExecStart=/opt/pi-ai/web/server.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/pi-ai /etc/pi-ai/model.env
+
+[Install]
+WantedBy=multi-user.target

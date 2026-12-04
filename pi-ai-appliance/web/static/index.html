@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pi-AI Local</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Pi-AI <span class="badge">LOCAL / OFFLINE</span></h1>
+      <p id="status">Checking local service...</p>
+    </header>
+    <section class="controls">
+      <label>Model <select id="model"></select></label>
+      <button id="clear" type="button">Clear conversation</button>
+    </section>
+    <section id="messages" aria-live="polite"></section>
+    <form id="chat">
+      <textarea id="prompt" maxlength="12000" rows="3" placeholder="Ask the local AI..." required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <details>
+      <summary>Documents</summary>
+      <input id="docfile" type="file" accept=".txt,.md,.csv,.log,.json">
+      <button id="upload" type="button">Index text</button>
+      <input id="search" type="search" placeholder="Search indexed text">
+      <div id="search-results"></div>
+    </details>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "qwen25-05b-q4km",
+      "name": "Qwen2.5 0.5B Instruct",
+      "type": "text",
+      "license": "Apache-2.0",
+      "license_url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/blob/main/README.md",
+      "repository": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "context_default": 512,
+      "recommended_ram_mb": 384
+    },
+    {
+      "id": "qwen3-06b-q4",
+      "name": "Qwen3 0.6B",
+      "type": "text",
+      "license": "Apache-2.0",
+      "license_url": "https://huggingface.co/Qwen/Qwen3-0.6B/blob/main/LICENSE",
+      "repository": "Qwen/Qwen3-0.6B-GGUF",
+      "file": "Qwen3-0.6B-Q8_0.gguf",
+      "context_default": 512,
+      "recommended_ram_mb": 640,
+      "note": "Only Q8_0 was present in the verified upstream GGUF repository."
+    },
+    {
+      "id": "smolvlm-256m-q8",
+      "name": "SmolVLM 256M (experimental)",
+      "type": "vision",
+      "license": "Apache-2.0",
+      "license_url": "https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/blob/main/LICENSE",
+      "repository": "ggml-org/SmolVLM-256M-Instruct-GGUF",
+      "file": "SmolVLM-256M-Instruct-Q8_0.gguf",
+      "mmproj": "mmproj-SmolVLM-256M-Instruct-Q8_0.gguf",
+      "context_default": 512,
+      "recommended_ram_mb": 768,
+      "note": "Experimental only. Low frame rate and small images should be expected."
+    }
+  ]
+}

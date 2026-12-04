@@ -1,0 +1,19 @@
+[Unit]
+Description=Pi-AI local IRC bot
+After=ngircd.service pi-ai-llama.service
+Requires=ngircd.service
+
+[Service]
+Type=simple
+User=piaiserver
+Group=piaiserver
+ExecStart=/opt/pi-ai/messaging/ai-bot.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
